@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>available course</title>
+    <script type="text/javascript" src="myscript.js"></script>
+
+    <style>
+        td{
+            background-color: aliceblue;
+        }
+
+        body{
+            padding: 50px;
+        }
+    </style>
+</head>
+<body>
+    <table  align="center" border="3" style="background-color: black;">
+        <tr align="center" style="background-color: lightblue;" >
+            <th width="100">Coure Id</th>
+            <th width="100">Coure name</th>
+            <th width="100">Trainer</th>
+            <th width="150">Duration in Weeks</th>
+        </tr>
+         <tbody align="center" id="coursetable"></tbody> <!--table body where rows will be inserted -->
+    </table>
+
+    <script type="text/javascript">
+        window.onload = function(){
+            showCourses();
+        }
+    </script>
+</body>
+</html>
